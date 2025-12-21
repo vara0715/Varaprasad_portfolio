@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   SINGLE LIGHT THEME (FINAL)
+   ========================= */
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 0 0% 100%;          /* white */
+    --foreground: 220 13% 9%;         /* near-black text */
+
+    /* Cards / surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 9%;
+
+    /* Primary (used sparingly) */
+    --primary: 220 13% 9%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary / muted */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 220 13% 9%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 220 13% 9%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & inputs */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 220 13% 9%;
+
+    /* Radius */
+    --radius: 0.75rem;
+  }
+
+  /* Global base styling */
+  html,
+  body {
+    background-color: white;
+    color: hsl(var(--foreground));
+  }
+}
